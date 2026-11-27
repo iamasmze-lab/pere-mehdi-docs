@@ -1,0 +1,28 @@
+[project]
+name = "pere-mehdi-docs"
+version = "1.0.0"
+description = "Père Mehdi Docs - lecteur PDF, Word et Excel"
+requires-python = ">=3.9"
+dependencies = [
+  "flet==0.28.3",
+  "pymupdf",
+  "python-docx",
+  "lxml==5.3.0",
+  "openpyxl",
+  "xlrd",
+  "pypdf",
+]
+
+[tool.flet]
+org = "km.peremehdi"
+product = "Père Mehdi Docs"
+company = "Père Mehdi"
+copyright = "Ismael"
+
+[tool.flet.app]
+path = "."
+
+[tool.flet.android.permission]
+"android.permission.READ_EXTERNAL_STORAGE" = true
+"android.permission.WRITE_EXTERNAL_STORAGE" = true
+"android.permission.MANAGE_EXTERNAL_STORAGE" = true
